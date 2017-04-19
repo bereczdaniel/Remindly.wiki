@@ -5,4 +5,5 @@ however, every member of the team had to create a unique **local.properties** fi
 eg. on a linux system:
 
 `ndk.dir=/home/user/Android/Sdk/ndk-bundle`
+
 `sdk.dir=/home/user/Android/Sdk`
