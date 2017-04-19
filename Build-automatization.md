@@ -7,3 +7,4 @@ eg. on a linux system:
 `ndk.dir=/home/user/Android/Sdk/ndk-bundle`
 
 `sdk.dir=/home/user/Android/Sdk`
+
