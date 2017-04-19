@@ -3,7 +3,7 @@ This page describes how to set up the project in [Travis-CI](https://travis-ci.o
 A **.travis.yml** file has to be added to the project's root library, in witch the following items are specified:
 * programming language
 * java version
-* s
+* os
 * android components to be installed
 * the sdk version used to compile the project
 * a system image for an emulator to run the tests on
