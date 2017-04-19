@@ -1,0 +1,3 @@
+This page describes how to set up the project in [Travis-CI](https://travis-ci.org/)
+
+A **.travis.yml** file has to be added to the project's root library. In it the following ....
