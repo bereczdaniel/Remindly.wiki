@@ -28,4 +28,5 @@ dependencies {
     })
 
     androidTestCompile 'com.android.support.test.uiautomator:uiautomator-v18:2.1.2'
+}
 ```
