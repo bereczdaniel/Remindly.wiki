@@ -11,4 +11,17 @@ dependencies {
 }
 ```
 
+### Instrumented Unit test with Android Testing Suppor Library
+These are tests that run on physical devices and emulators, and they can take advantage of the Android framework APIs and supporting APIs, such as the Android Testing Support Library.
+
+We needed to add the following lines to the build.gradle file dependencies section.
+
+```gradle
+dependencies {
+  androidTestCompile 'com.android.support.test:runner:0.5'
+  androidTestCompile 'com.android.support.test:rules:0.5'
+  androidTestCompile 'com.android.support.test.espresso:espresso-core:2.2.2'
+  androidTestCompile 'com.android.support.test.uiautomator:uiautomator-v18:2.1.2'
+}
+```
 TODO: Write the documentation for the unit tests
